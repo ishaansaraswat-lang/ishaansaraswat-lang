@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Ishaan_Saraswat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ishaansaraswat24@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-janukishusaraswat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-ishaansaraswat24%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
@@ -164,8 +164,8 @@ I'm always open to discussing full-stack engineering opportunities, product coll
   <a href="https://www.linkedin.com/in/ishaan-saraswat-tech/">
     <img src="https://img.shields.io/badge/LinkedIn-Ishaan_Saraswat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:janukishusaraswat@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-janukishusaraswat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="mailto:ishaansaraswat24@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-ishaansaraswat24%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/ishaansaraswat-lang">
     <img src="https://img.shields.io/badge/GitHub-ishaansaraswat--lang-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
