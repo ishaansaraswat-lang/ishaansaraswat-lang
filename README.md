@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/ishaan-saraswat-tech/">
     <img src="https://img.shields.io/badge/LinkedIn-Ishaan_Saraswat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ishaansaraswat24@gmail.com">
+  <a href="mailto:janukishusaraswat@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-janukishusaraswat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
@@ -80,31 +80,44 @@ I'm a Full-Stack Web Developer based in **Jaipur, India**, focused on building p
 
 ## 🚀 Featured Projects
 
-### 1. 🏭 ForgeFlow — *Manufacturing Operations & ERP Platform* `ACTIVE`
-> An operations command center engineered for manufacturing teams to monitor workforce, shift logs, production lines, and plant KPIs in one unified workspace.
-
-- **Problem:** Factory operations often split attendance, production output, quality checks, and inventory across disconnected spreadsheets.
-- **Solution:** Built a modular ERP dashboard with a dark-navy command sidebar organized into **Workspace**, **Workforce**, and **Operations**, backed by a scalable 14+ module route architecture (`Overview`, `Production`, `Quality`, `Inventory`, `Maintenance`, `Procurement`, `Sales`, `Finance`, `R&D`, `Reports`, and more).
-- **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `TanStack Router` `Vite` `Supabase`
-
----
-
-### 2. 🎓 CampusHub — *College Event, Attendance & Placement Platform* `COMPLETED`
-> A full-stack university operations platform built to digitize campus events, QR-based attendance tracking, and recruitment drives with strict multi-role access control.
-
-- **Problem:** Manual event check-ins, scattered placement spreadsheets, and lack of role separation create administrative bottlenecks on campus.
-- **Solution:** Architected a multi-role **RBAC** system with dedicated dashboards for **Super Admin, Event Admin, Placement Admin, Admissions Admin, and Students**, secured by **Supabase PostgreSQL RLS**. Includes sub-event capacity enforcement, QR check-in workflows, real-time attendance analytics, **Student 360** profiles, and automated job eligibility filtering.
-- **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Supabase` `PostgreSQL`
-- **Repository:** [github.com/ishaansaraswat-lang/CampusHub](https://github.com/ishaansaraswat-lang/CampusHub)
-
----
-
-### 3. 🪨 StoneSetu — *Digital Stone & Marble Marketplace* `COMPLETED`
+### 1. 🪨 StoneSetu — *Digital Stone & Marble Marketplace* `LIVE`
 > A B2B & B2C marketplace designed to bring transparency and structured discovery to the stone and marble supply chain.
 
 - **Problem:** Buyers and retailers face fragmented supplier networks, unclear specifications, and opaque pricing when sourcing stone and marble.
 - **Solution:** Built a responsive catalog and discovery platform connecting verified suppliers, retailers, and customers with structured listings, specification comparisons, inquiry workflows, and transparent pricing.
 - **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
+- **Links:**
+  <a href="https://YOUR_STONESETU_LIVE_URL">
+    <img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="StoneSetu Live Demo" />
+  </a>
+  <a href="https://github.com/ishaansaraswat-lang/YOUR_STONESETU_REPO">
+    <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="StoneSetu Repo" />
+  </a>
+
+---
+
+### 2. 🎓 CampusHub — *College Event, Attendance & Placement Platform* `LIVE`
+> A full-stack university operations platform built to digitize campus events, QR-based attendance tracking, and recruitment drives with strict multi-role access control.
+
+- **Problem:** Manual event check-ins, scattered placement spreadsheets, and lack of role separation create administrative bottlenecks on campus.
+- **Solution:** Architected a multi-role **RBAC** system with dedicated dashboards for **Super Admin, Event Admin, Placement Admin, Admissions Admin, and Students**, secured by **Supabase PostgreSQL RLS**. Includes sub-event capacity enforcement, QR check-in workflows, real-time attendance analytics, **Student 360** profiles, and automated job eligibility filtering.
+- **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Supabase` `PostgreSQL`
+- **Links:**
+  <a href="https://YOUR_CAMPUSHUB_LIVE_URL">
+    <img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="CampusHub Live Demo" />
+  </a>
+  <a href="https://github.com/ishaansaraswat-lang/CampusHub">
+    <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="CampusHub Repo" />
+  </a>
+
+---
+
+### 3. 🏭 ForgeFlow — *Manufacturing Operations & ERP Platform* `ACTIVE`
+> An operations command center engineered for manufacturing teams to monitor workforce, shift logs, production lines, and plant KPIs in one unified workspace.
+
+- **Problem:** Factory operations often split attendance, production output, quality checks, and inventory across disconnected spreadsheets.
+- **Solution:** Built a modular ERP dashboard with a dark-navy command sidebar organized into **Workspace**, **Workforce**, and **Operations**, backed by a scalable 14+ module route architecture (`Overview`, `Production`, `Quality`, `Inventory`, `Maintenance`, `Procurement`, `Sales`, `Finance`, `R&D`, `Reports`, and more).
+- **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `TanStack Router` `Vite` `Supabase`
 
 ---
 
@@ -114,15 +127,6 @@ I'm a Full-Stack Web Developer based in **Jaipur, India**, focused on building p
 - **Problem:** Retail investors switch between multiple portals to compare financials, subscription status, and allotment tracking.
 - **Solution:** Created a unified interface featuring detailed IPO cards (Revenue, Profit, EPS, price bands, lot sizes), investor category breakdowns (**QIB, NII, Retail**), and a persistent **My Applications** tracker powered by Supabase Auth and PostgreSQL.
 - **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
-
----
-
-### 5. 💼 JobTrack — *Job Application & Career Pipeline Tracker* `COMPLETED`
-> A streamlined career pipeline tracker built to organize applications, deadlines, and interview stages.
-
-- **Key Features:** Centralized role/company logging, structured status progression from application to offer, fast responsive UI for daily updates, and automated deployments on Vercel.
-- **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `Supabase` `Vercel`
-- **Repository:** [github.com/ishaansaraswat-lang/JobTrack](https://github.com/ishaansaraswat-lang/JobTrack)
 
 ---
 
