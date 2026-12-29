@@ -87,11 +87,8 @@ I'm a Full-Stack Web Developer based in **Jaipur, India**, focused on building p
 - **Solution:** Built a responsive catalog and discovery platform connecting verified suppliers, retailers, and customers with structured listings, specification comparisons, inquiry workflows, and transparent pricing.
 - **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
 - **Links:**
-  <a href="https://YOUR_STONESETU_LIVE_URL">
+  <a href="https://stonesetu.lovable.app/browse">
     <img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="StoneSetu Live Demo" />
-  </a>
-  <a href="https://github.com/ishaansaraswat-lang/YOUR_STONESETU_REPO">
-    <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="StoneSetu Repo" />
   </a>
 
 ---
@@ -103,7 +100,7 @@ I'm a Full-Stack Web Developer based in **Jaipur, India**, focused on building p
 - **Solution:** Architected a multi-role **RBAC** system with dedicated dashboards for **Super Admin, Event Admin, Placement Admin, Admissions Admin, and Students**, secured by **Supabase PostgreSQL RLS**. Includes sub-event capacity enforcement, QR check-in workflows, real-time attendance analytics, **Student 360** profiles, and automated job eligibility filtering.
 - **Tech Stack:** `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Supabase` `PostgreSQL`
 - **Links:**
-  <a href="https://YOUR_CAMPUSHUB_LIVE_URL">
+  <a href="https://campushub-hq.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="CampusHub Live Demo" />
   </a>
   <a href="https://github.com/ishaansaraswat-lang/CampusHub">
